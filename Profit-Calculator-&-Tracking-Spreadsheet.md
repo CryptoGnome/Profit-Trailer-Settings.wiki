@@ -1,0 +1,2 @@
+To access the spreadsheet I use in the videos go to the link below and use : File-Make Copy to save to your google drive.
+https://docs.google.com/spreadsheets/d/1grue36h46amNOHJMcLtF2rzZ1DnpB7rjg6UmflrH1_A/edit?usp=sharing
