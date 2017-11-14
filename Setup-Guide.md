@@ -1,5 +1,4 @@
-# SETUP GUIDE
-Get a license
+Get a license here
 
 https://profittrailer.io/pt/all/?campaign=CryptoGnome
 
