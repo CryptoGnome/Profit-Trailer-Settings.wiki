@@ -1,6 +1,6 @@
 # These are coins our community feel should not be traded at this time due to the current status/pump and dump history.
 
-_**To not use these please add them to your pairs files.**_
+_**To disable trading of these coins, please add them to your pairs files.**_
 
 BTC-POT_trading_enabled=false
 
