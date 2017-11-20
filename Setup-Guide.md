@@ -1,6 +1,6 @@
 Get a license here
 
-https://profittrailer.io/pt/all/?campaign=CryptoGnome
+https://profittrailer.io/pt/CryptoGnome/
 
 Download the latest release of ProfitTrailer.zip
 
@@ -59,7 +59,7 @@ ALL_trading_enabled = true
 
 # 4. Buy and Activate Your Profit Trailer Bot License
 
-- Go here: https://profittrailer.io/pt/all/?campaign=CryptoGnome
+- Go here: https://profittrailer.io/pt/CryptoGnome/
 - Purchase your Profit Trailer license. Currently it costs 0.03btc for one license.
 - At check out you will be asked to enter your API key. Enter the first API key you created at Bittrex/Poloniex. (Not your secret key – never give these away).
 
