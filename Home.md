@@ -2,4 +2,13 @@
 
 Please use the directory on the right to find what you are looking for!
 
+Support this channel by using the links below:
+
+Profit Trailer:
+https://profittrailer.io/pt/CryptoGnome/
+
+Binance:
+https://www.binance.com/?ref=11615560
+
+
 
