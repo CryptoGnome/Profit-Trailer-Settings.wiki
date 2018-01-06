@@ -21,6 +21,8 @@ Go here: [BUY  LICENSE ](https://profittrailer.com/pt/CryptoGnome/ )
 
 Purchase your ProfitTrailer license.
 
+Download Latest Profit Trailer Release Here: https://github.com/taniman/profit-trailer/releases 
+
 At check out you will be asked to enter your API key. Enter the first API key you created at Bittrex/Poloniex/Binance. (Not your secret key – never give these away).
 
 Send BTC from your wallet to the given wallet address. 
