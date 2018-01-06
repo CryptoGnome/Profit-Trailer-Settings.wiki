@@ -20,9 +20,7 @@ Create TWO API keys with all options enabled, except “withdraw”. Each one
 Go here: [BUY  LICENSE ](https://profittrailer.com/pt/CryptoGnome/ )
 
 Purchase your ProfitTrailer license.
-
-Download Latest Profit Trailer Release Here: https://github.com/taniman/profit-trailer/releases 
-
+ 
 At check out you will be asked to enter your API key. Enter the first API key you created at Bittrex/Poloniex/Binance. (Not your secret key – never give these away).
 
 Send BTC from your wallet to the given wallet address. 
@@ -63,7 +61,7 @@ Install Java 8 JRE
 Install Nodepad++
 
 ## 5. Setup ProfitTrailer!
-Download the latest release of ProfitTrailer.zip and [CryptoGnome's Settings](https://github.com/CryptoGnome/Profit-Trailer-Settings/releases) for PT to your desktop
+Download Latest Profit Trailer Release Here: https://github.com/taniman/profit-trailer/releases and [CryptoGnome's Settings](https://github.com/CryptoGnome/Profit-Trailer-Settings/releases) for PT to your desktop
 
 Unzip the files
 
