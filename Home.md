@@ -1,18 +1,28 @@
-Want to Support The Discord? Use any of Our Affilaite Links Below!
-------------------------------------------------------------------------------
-Profit Trailer:
+## Want to Support The Discord? Use any of Our Affilaite Links Below!
+
+ProfitTrailer:
 https://profittrailer.com/pt/CryptoGnome/ 
-----------------------------------------------------
-Profit Trailer Feeder:
+
+ProfitTrailer Feeder:
 https://cryptoprofitbot.com/?ref=CryptoGnome
-----------------------------------------------------
+
+PTtracker:
+http://pttracker.net/?r=3
+
+CryptoHopper (Try it FREE for 30 Day's):
+https://www.cryptohopper.com/?atid=744
+
 Binance:
 https://www.binance.com/?ref=11615560
-----------------------------------------------------
-VPS OPTIONS:
-https://www.vultr.com/?ref=7300008
-https://billing.virmach.com/aff.php?aff=3389
------------------------------------------------------
-Buy Bitcoin on CoinBase:
-https://www.coinbase.com/join/596e0bae9fb680020742d903
 
+Vultr VPS:
+https://www.vultr.com/?ref=7300008
+
+Virmach VPS:
+https://billing.virmach.com/aff.php?aff=3389
+
+TradingView (Try it FREE for 30 Day's):
+https://tradingview.go2cloud.org/aff_c?offer_id=2&aff_id=9584
+
+CoinBase (Get $10 Free):
+https://www.coinbase.com/join/596e0bae9fb680020742d903
