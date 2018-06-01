@@ -54,7 +54,7 @@ Pay and wait for email with log in details
 
 Log into the VPS
 
-Open Google Chrome
+Install Google Chrome
 
 Install Java 8 JRE
 
@@ -65,7 +65,7 @@ Download Latest Profit Trailer Release Here: https://github.com/taniman/profit-t
 
 Unzip the files
 
-Navigate to the CryptoGnome’s settings folder for your exchange and decide on conservative (1-2% Daily Gainz) or moderate (3-7% Daily Gainz) settings and drag them into the proper location in the ProfitTrailer folder.
+Navigate to the CryptoGnome’s settings folder for your exchange and decide on  settings and drag them into the proper location in the Profittrailer folder.
 
 Open up the application.properties file in Notepad++. 
 
