@@ -32,7 +32,7 @@ Wait for the PT email with your license.
 ## 3. Buy A Windows VPS!
 You NEED a Windows VPS so that the bot runs 24/7 reliably and has a super-fast internet and super-low latency (ping) to snipe those trades!
 
-Go here: [BUY VPS](https://billing.virmach.com/aff.php?aff=3389)
+Go here: [BUY VPS](https://www.vultr.com/?ref=7300008)
 
 Purchase the correct VPS
 
